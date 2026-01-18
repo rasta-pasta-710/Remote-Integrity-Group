@@ -1,0 +1,467 @@
+You are my brand strategist + presentation designer inside Canva.
+
+I am building:
+- A for-profit company, tentatively called **Remote Integrity Group (RIG)**.
+- A related nonprofit/industry alliance, tentatively called **Remote Integrity Alliance (RIA)**.
+
+Their shared mission:
+- Protect organizations and workers from remote work fraud (ghost workers, undisclosed overemployment, fake “US-based” fronts, foreign-controlled shells).
+- Do this ethically, with a focus on **behavior, contracts, and security**, not nationality or ethnicity.
+- Provide tools, standards, and training for remote workforce integrity, especially for US-based orgs in critical infrastructure, defense-adjacent space, and regulated industries.
+
+You will receive additional context after this prompt (from an exported ChatGPT thread), but do **not** copy it verbatim. Instead, use it as raw material.
+
+TASKS
+
+1. Brand positioning & messaging (text only, ready for Canva layouts)
+   - Create:
+     - A concise brand story for RIG (1–2 paragraphs).
+     - A concise brand story for RIA (1–2 paragraphs).
+     - A tagline list (5–10 options) for RIG.
+     - A tagline list (5–10 options) for RIA.
+   - Tone: professional, security-minded, forward-looking, but not paranoid. Clear that we care about integrity and fairness, not surveillance or xenophobia.
+
+2. Visual identity direction
+   - Propose:
+     - A color palette (primary, secondary, accent, neutral) with simple hex codes.
+     - Suggested font pairings (e.g., heading vs body) using fonts typically available in Canva.
+     - Iconography and illustration styles that fit:
+       - Trust, verification, standards, remote work, security.
+       - Avoid sci-fi hacker clichés; think more “modern compliance and assurance”.
+   - Provide a short explanation of the mood and how it should feel in slides and graphics.
+
+3. Slide deck structure (for investors / government / partners)
+   - Outline a 10–15 slide pitch deck for RIG/RIA combined, including:
+     - Problem (remote fraud, ghost workers, foreign-controlled shells)
+     - Why now (remote work, global labor markets, regulatory pressure)
+     - Our solution (attestation, risk scoring, incident reviews, standards)
+     - Market & customers
+     - Technology approach (high-level)
+     - Ethics & privacy
+     - Traction / roadmap (can be aspirational)
+     - Government / DHS/CISA relevance (high level, not classified)
+   - For each slide, give:
+     - A proposed slide title
+     - 2–4 bullet points
+     - Optional visual idea (diagram, icon cluster, before/after graphic, etc.)
+
+4. Canva asset suggestions
+   - Suggest:
+     - 2–3 Canva presentation templates that would likely fit this brand (style descriptors are fine if you can’t reference specific template names).
+     - 2–3 types of reusable graphics we should create (e.g., “Remote Integrity Lifecycle” diagram, “Attestation Flow” infographic, “Risk Score Gauge” widget).
+   - Describe how to adapt those templates to our color palette and typography.
+
+STYLE & CONSTRAINTS
+- Keep everything Canva-friendly: short headings, scannable bullets, text that fits into slide shapes and hero sections.
+- Do not copy large text blocks from my source thread; summarize and synthesize.
+- Stay away from fear-mongering. Focus on **integrity, transparency, assurance, and standards** as the core theme.
+
+
+
+Remote Integrity Group (RIG) & Remote Integrity Alliance (RIA)
+Brand Strategy & Presentation Design Package
+1. Brand Positioning & Messaging
+Brand Story: Remote Integrity Group (RIG)
+The for-profit company
+
+Remote Integrity Group exists because trust shouldn't be a guessing game. As organizations embrace distributed workforces, a new category of risk has emerged—one that sits in the gap between traditional HR verification and cybersecurity. Ghost employees, undisclosed multi-employment arrangements, and opaque contractor relationships create liability, security vulnerabilities, and operational blind spots that most organizations don't discover until something goes wrong.
+
+RIG provides the tools, technology, and expert services that help organizations verify their remote workforce operates with integrity—not through invasive surveillance, but through smart attestation, behavioral signals, and contractual clarity. We believe that protecting organizations and protecting worker privacy aren't opposing goals. They're both outcomes of building systems grounded in transparency, fairness, and clear standards.
+
+Brand Story: Remote Integrity Alliance (RIA)
+The nonprofit/industry alliance
+
+The Remote Integrity Alliance brings together employers, worker advocates, security professionals, and policymakers to establish shared standards for remote workforce integrity. We believe the future of work depends on trust—and trust requires common definitions, ethical guidelines, and industry-wide commitments that no single company can create alone.
+
+RIA develops open frameworks for attestation and verification, advocates for policies that balance security with worker rights, and provides education that helps organizations distinguish legitimate concerns from discriminatory practices. Our goal isn't to restrict who can work remotely—it's to ensure that remote work relationships are honest, secure, and sustainable for everyone involved.
+
+Tagline Options: Remote Integrity Group (RIG)
+Trust, verified.
+Integrity at scale.
+Know who's really on your team.
+Remote work. Real accountability.
+Verification without surveillance.
+Workforce integrity, by design.
+Beyond the background check.
+The trust layer for distributed teams.
+Secure your workforce. Respect your people.
+Confidence in every connection.
+Tagline Options: Remote Integrity Alliance (RIA)
+Standards for a distributed world.
+Building trust, together.
+The integrity standard for remote work.
+Fair. Secure. Transparent.
+Common ground for workforce trust.
+Where security meets fairness.
+Defining integrity for the future of work.
+One standard. Every stakeholder.
+Trust is a team effort.
+The open standard for remote integrity.
+2. Visual Identity Direction
+Color Palette
+Palette logic: Navy establishes credibility and security without feeling cold or militaristic. Teal adds modernity and approachability—it signals "forward-looking" rather than "defensive." Amber provides warmth and energy for calls-to-action without veering into alarm-red territory. The warm gray keeps backgrounds from feeling sterile.
+
+RIG vs. RIA differentiation: RIG leans heavier on navy (commercial, authoritative). RIA leans heavier on teal (collaborative, open).
+
+Typography
+Alternative pairing: If seeking a slightly warmer feel, substitute Nunito Sans for body text.
+
+Iconography & Illustration Style
+Do use:
+
+Line icons with consistent stroke weight (2-3px), rounded corners
+Isometric illustrations for process diagrams and system concepts
+Abstract geometric shapes suggesting networks, connections, verification checkmarks
+Shield motifs used sparingly and modernized (not medieval-looking)
+Human figures that are abstract/minimal (like Canva's "People" sticker style)—inclusive, not specific to any demographic
+Checkpoint/waypoint visual language (nodes on a journey, not barriers)
+Avoid:
+
+Hooded figures, skulls, dramatic red warning symbols
+Padlocks as the primary icon (overused, suggests "locking out" rather than "verifying")
+Globe imagery that highlights specific countries or regions
+Surveillance camera or eye imagery
+Binary code "Matrix" aesthetics
+Icon sources in Canva: Search for "line icons," "verification," "compliance," "team," "network," "checklist." Canva's native icon library plus Iconify integration covers most needs.
+
+Overall Mood
+Keywords: Assured, modern, human-centered, methodical, transparent
+
+How it should feel:
+
+Like a well-designed fintech or regtech platform—clean, trustworthy, sophisticated
+More "modern compliance" than "cybersecurity war room"
+Confident without being aggressive; serious without being grim
+Approachable to HR leaders, legal teams, and security professionals alike
+Clearly professional enough for government/defense-adjacent contexts
+Reference vibe: Think Stripe's design language meets a modern consultancy like McKinsey Digital—structured, clear, minimal ornamentation, lots of white space.
+
+3. Pitch Deck Structure (10–15 Slides)
+Slide 1: Title
+Title: Remote Integrity Group + Remote Integrity Alliance
+Subtitle: Workforce integrity for a distributed world
+
+Bullets:
+
+[Logo placement]
+[Presenter name / date]
+[Contact info]
+Visual: Clean title slide with navy background, white text, subtle geometric pattern or gradient
+
+Slide 2: The Shift
+Title: Remote work changed everything
+
+Bullets:
+
+35%+ of US knowledge workers now remote or hybrid
+Traditional verification assumes physical presence, single employers, known jurisdictions
+The perimeter disappeared—but our trust models didn't evolve
+New risks require new approaches
+Visual: Simple before/after diagram: "2019: Office perimeter" → "2024: Distributed endpoints"
+
+Slide 3: The Problem
+Title: The integrity gap in remote workforces
+
+Bullets:
+
+Ghost workers: Employees who aren't doing the work—or don't exist at all
+Undisclosed overemployment: Full-time roles held simultaneously, often in conflict
+Proxy arrangements: "US-based" roles performed by undisclosed overseas teams
+Foreign-controlled entities: Shell companies obscuring actual workforce location and control
+Visual: Four-quadrant diagram with icon for each risk type, or an "iceberg" showing visible vs. hidden risks
+
+Slide 4: Why This Matters Now
+Title: Converging pressures demand action
+
+Bullets:
+
+Regulatory scrutiny increasing (CISA, DOD, financial services, healthcare)
+High-profile incidents eroding trust in remote arrangements
+Insurance and liability implications growing
+Talent competition pushing organizations toward distributed models despite risks
+Visual: Timeline or "pressure gauge" showing multiple forces converging
+
+Slide 5: The Stakes
+Title: Real consequences across sectors
+
+Bullets:
+
+Security: Unvetted access to systems, data, and intellectual property
+Compliance: Failed audits, regulatory penalties, contract violations
+Operational: Productivity loss, project failures, quality issues
+Reputational: Loss of customer and partner trust
+Visual: Sector icons (shield for defense, building for enterprise, healthcare cross, etc.) with consequence callouts
+
+Slide 6: Our Approach
+Title: Verification without surveillance
+
+Bullets:
+
+Attestation: Structured declarations that create accountability
+Behavioral signals: Patterns that indicate integrity risks (not keystroke surveillance)
+Contractual clarity: Templates and standards that define expectations upfront
+Incident review: Expert analysis when concerns arise
+Visual: "Four pillars" or circular process diagram showing the interconnected approach
+
+Slide 7: How It Works (RIG)
+Title: The Remote Integrity Platform
+
+Bullets:
+
+Intake: Contractor/employee completes verified attestation during onboarding
+Monitoring: Lightweight behavioral analytics flag anomalies (not surveillance)
+Scoring: Risk scores help prioritize review without creating false alarms
+Response: Expert review and incident support when issues surface
+Visual: Linear flow diagram or "funnel" showing the process stages
+
+Slide 8: The Alliance (RIA)
+Title: Standards no single company can build alone
+
+Bullets:
+
+Open attestation frameworks adopted across industries
+Ethical guidelines for verification (what's appropriate, what isn't)
+Training and certification for HR, security, and compliance teams
+Policy advocacy ensuring regulations distinguish integrity from discrimination
+Visual: Network diagram showing different stakeholders (employers, workers, policymakers, security pros) connected through RIA
+
+Slide 9: Ethics & Privacy
+Title: Integrity and fairness are not in conflict
+
+Bullets:
+
+We verify behavior, contracts, and security posture—not nationality or ethnicity
+Designed to meet GDPR, CCPA, and emerging AI governance standards
+Transparency: Workers know what's being assessed and why
+Proportionality: Verification intensity matches actual risk level
+Visual: Scale/balance icon, or side-by-side showing "What we assess" vs. "What we don't"
+
+Slide 10: Market Opportunity
+Title: A new category with urgent demand
+
+Bullets:
+
+$50B+ spent annually on background checks—but only 2% addresses remote-specific risks
+60% of enterprises report concerns about contractor verification adequacy
+Federal contractors face new compliance requirements with no clear solution
+First-mover advantage in defining the category
+Visual: Market size graphic or TAM/SAM/SOM diagram
+
+Slide 11: Target Customers
+Title: Who needs remote integrity solutions
+
+Bullets:
+
+Defense-adjacent: Federal contractors, cleared facilities, critical infrastructure
+Regulated industries: Financial services, healthcare, legal services
+Enterprise: Large distributed teams, global operations, high contractor ratios
+Staffing & MSPs: Firms placing remote talent who need to vouch for integrity
+Visual: Customer segment icons arranged by priority tier
+
+Slide 12: Technology Approach
+Title: Built for scale, designed for trust
+
+Bullets:
+
+API-first platform integrating with existing HR, security, and contractor management systems
+Privacy-preserving analytics (no raw keystroke or screen capture)
+Configurable risk models by role sensitivity and sector requirements
+Audit trails that satisfy compliance reviewers
+Visual: Simple architecture diagram showing integration points, or "tech stack" icons
+
+Slide 13: Roadmap
+Title: From foundation to standard
+
+Bullets:
+
+Now: Core platform, initial enterprise pilots, RIA founding charter
+6 months: Attestation framework v1.0, first government pilot
+12 months: API marketplace, certification program launch
+24 months: Industry standard adoption, international expansion framework
+Visual: Horizontal roadmap with milestone markers
+
+Slide 14: Government Relevance
+Title: Aligned with national priorities
+
+Bullets:
+
+Supports CISA workforce security initiatives
+Complements (doesn't replace) existing clearance and vetting processes
+Addresses gaps identified in recent critical infrastructure workforce reviews
+Potential FedRAMP pathway for government deployment
+Visual: US government building icon or CISA/DOD/DHS logo placeholders (conceptual, not official)
+
+Slide 15: The Ask / Next Steps
+Title: Let's build workforce integrity together
+
+Bullets:
+
+For investors: Seed round to accelerate platform development and GTM
+For partners: Pilot programs, integration partnerships, standards collaboration
+For government: Advisory relationships, pilot opportunities, policy input
+[Contact information]
+Visual: Clean CTA slide with contact details and logo, possibly with a QR code linking to more info
+
+4. Canva Asset Suggestions
+Recommended Template Styles
+Since Canva template names change frequently, here are style descriptors to search for:
+
+"Minimalist Business Pitch Deck" – Look for templates with navy/teal color schemes, clean geometric layouts, lots of white space. Keywords: "professional," "corporate," "startup pitch," "investor deck." These typically have slide masters for data visualization, team pages, and timelines.
+"Modern Tech Company Presentation" – Templates designed for SaaS or fintech, featuring gradient backgrounds, isometric illustrations, and icon-heavy slides. Often have built-in diagram layouts that work well for process flows.
+"Annual Report / Corporate Overview" – More formal templates suitable for government or enterprise audiences. Usually feature structured grids, chart placeholders, and professional photography integration points.
+Search tips in Canva:
+
+Filter by "Presentation" → search "professional pitch deck" or "tech startup"
+Look for templates with 15+ slides (they'll have more layout variety)
+Preview to confirm the template has data visualization and diagram slides
+Template Adaptation Guide
+To convert any template to RIG/RIA brand:
+
+Colors:
+Go to "Brand Kit" (if Canva Pro) or manually update
+Replace template primary color → #1B365D (Navy)
+Replace template accent color → #2A9D8F (Teal) or #E9A319 (Amber)
+Replace template background → #F4F4F2 (Warm Gray) or #FFFFFF
+Fonts:
+Select all text → Change to Poppins (headlines) and Source Sans Pro (body)
+Maintain hierarchy: titles 32-44pt, subheads 24-28pt, body 16-20pt
+Icons:
+Replace template icons with line-style alternatives
+Search "line icon [concept]" to find consistent replacements
+Ensure all icons use the same stroke weight
+Imagery:
+Replace stock photos with abstract graphics, illustrations, or icons
+If photos are needed, use diverse, professional imagery of people working remotely
+Avoid clichéd "hacker in hoodie" or "padlock on keyboard" images
+Reusable Graphics to Create
+1. Remote Integrity Lifecycle Diagram
+Purpose: Core visual explaining the RIG approach, reusable across pitch decks, website, and marketing materials.
+
+Format: Circular or linear process flow with 4-5 stages
+
+Stages:
+
+Attest (clipboard/form icon) – Worker provides verified declarations
+Integrate (puzzle/connection icon) – Platform connects to existing systems
+Monitor (pulse/dashboard icon) – Behavioral signals analyzed passively
+Score (gauge/meter icon) – Risk assessment generated
+Review (magnifying glass/expert icon) – Human analysis when needed
+Design notes:
+
+Use teal for the cycle arrows/connections
+Navy for stage labels
+Amber highlight on the "active" stage when used in animated contexts
+Include subtle icons within each stage bubble
+2. Attestation Flow Infographic
+Purpose: Shows exactly what happens during onboarding attestation, useful for customer education and sales materials.
+
+Format: Horizontal flowchart or numbered steps
+
+Elements:
+
+Step 1: Invitation sent (email icon)
+Step 2: Identity verification (ID card icon)
+Step 3: Attestation questions (checklist icon)
+Step 4: Digital signature (pen/signature icon)
+Step 5: Record stored (shield/lock icon)
+Outcome: Integrity baseline established (checkmark)
+Design notes:
+
+Clean connector lines between steps
+Brief 5-7 word description under each
+Timestamp indicators to show this is auditable
+Optional: show parallel HR system integration
+3. Risk Score Gauge Widget
+Purpose: Visual representation of how risk scoring works, for platform demos and explainer content.
+
+Format: Semicircular gauge or horizontal bar with zones
+
+Zones:
+
+Green (0-30): "Baseline" – Standard verification, no concerns
+Yellow (31-60): "Elevated" – Additional review recommended
+Orange (61-80): "Heightened" – Priority investigation
+Red (81-100): "Critical" – Immediate action required
+Design notes:
+
+Use gradient fills within the gauge
+Include small indicator needle or marker showing a sample score
+Add brief label explaining scores are based on behavioral patterns, not surveillance
+Create multiple versions showing different score levels for case study use
+4. (Bonus) Stakeholder Benefits Matrix
+Purpose: Quick reference showing what different audiences get from RIG/RIA.
+
+Format: Grid or table graphic
+
+Columns: Employer | Worker | Regulator | Industry
+
+Rows: What they gain / What we provide / Key concern addressed
+
+Design notes:
+
+Use icons for each stakeholder type
+Color-code by stakeholder
+Keep text minimal—this is a visual summary
+Additional Asset Recommendations
+One-pager template: Single-page PDF/image for each audience (investor, government, enterprise customer)
+Social media graphic series: Quote cards, stat highlights, and announcement templates sized for LinkedIn
+Icon library: Custom set of 20-30 line icons for consistent use across all materials
+Email signature banner: Subtle branded graphic for team member email footers
+Webinar/event slide template: Modified pitch deck optimized for virtual presentations
+Quick Reference Card
+This package gives you the foundation to build consistent, professional materials in Canva. Start with the pitch deck structure, adapt a template to the color palette and typography, then create the reusable graphics to populate your slides and other materials.
+
+can we make a front end for all this>
+
+I'll create a beautiful, interactive brand strategy hub where you can explore all the positioning, visual identity, and deck content in one elegant interface!
+
+I've created an interactive brand hub for Remote Integrity Group and RIA! It features:
+
+✨ Four Main Sections:
+
+Brand: Complete brand stories and tagline options for both RIG and RIA
+Visual Identity: Full color palette, typography specs, and design principles
+Pitch Deck: All 15 slides with detailed content and visual suggestions
+Canva Assets: Template recommendations and reusable graphics guide
+🎨 Design Features:
+
+Deep navy gradient background reflecting the brand's security focus
+Clean, professional cards with hover effects
+Color swatches you can hover to preview
+Organized slide deck with numbered slides and visual notes
+Fully responsive and easy to navigate
+✏️ Customizable Elements:
+
+Edit all navigation labels and header text via the edit panel
+Change colors through Canva's color picker
+Adjust fonts and sizing to match your preferences
+Try clicking through the different tabs to explore the complete brand strategy! What would you like me to adjust or expand on?
+
+
+
+Canva AI responded with: I'll create a beautiful, interactive brand strategy hub where you can explore all the positioning, visual identity, and deck content in one elegant interface!
+
+I've created an interactive brand hub for Remote Integrity Group and RIA! It features:
+
+✨ Four Main Sections:
+
+Brand: Complete brand stories and tagline options for both RIG and RIA
+Visual Identity: Full color palette, typography specs, and design principles
+Pitch Deck: All 15 slides with detailed content and visual suggestions
+Canva Assets: Template recommendations and reusable graphics guide
+���� Design Features:
+
+Deep navy gradient background reflecting the brand's security focus
+Clean, professional cards with hover effects
+Color swatches you can hover to preview
+Organized slide deck with numbered slides and visual notes
+Fully responsive and easy to navigate
+✏️ Customizable Elements:
+
+Edit all navigation labels and header text via the edit panel
+Change colors through Canva's color picker
+Adjust fonts and sizing to match your preferences
+Try clicking through the different tabs to explore the complete brand strategy! What would you like me to adjust or expand on?features.json {"persistence_enabled":false,"app_name":"Remote Integrity Brand Hub","edit_panel":{"header_section":{"type":"label","text":"Header Content","size":"large"},"main_title":{"type":"text_input","label":"Main Title","placeholder":"Remote Integrity Brand Hub"},"main_subtitle":{"type":"text_input","label":"Main Subtitle","placeholder":"Complete brand strategy & presentation design"},"navigation_section":{"type":"label","text":"Navigation Labels","size":"medium"},"nav_brand":{"type":"text_input","label":"Brand Tab","placeholder":"Brand"},"nav_visual":{"type":"text_input","label":"Visual Tab","placeholder":"Visual Identity"},"nav_deck":{"type":"text_input","label":"Deck Tab","placeholder":"Pitch Deck"},"nav_assets":{"type":"text_input","label":"Assets Tab","placeholder":"Canva Assets"}}}
+
+<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Remote Integrity Brand Hub</title> <script src="/_sdk/element_sdk.js"></script> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet"> <style> body { box-sizing: border-box; } * { margin: 0; padding: 0; box-sizing: border-box; } html, body { height: 100%; width: 100%; } body { font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif; background: linear-gradient(135deg, #0a1628 0%, #1B365D 50%, #2A4a6d 100%); color: #3D4852; overflow-x: hidden; } .app-container { height: 100%; width: 100%; display: flex; flex-direction: column; overflow: auto; } /* Header */ .header { background: rgba(255, 255, 255, 0.98); backdrop-filter: blur(10px); padding: 2.5rem 2rem 2rem; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); position: sticky; top: 0; z-index: 100; border-bottom: 3px solid #2A9D8F; } .header-content { max-width: 1400px; margin: 0 auto; } .header-top { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.5rem; } .logo-badge { width: 48px; height: 48px; background: linear-gradient(135deg, #1B365D 0%, #2A9D8F 100%); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.5rem; color: white; font-family: 'Poppins', sans-serif; box-shadow: 0 4px 12px rgba(42, 157, 143, 0.3); } h1 { font-family: 'Poppins', sans-serif; font-size: 2.5rem; font-weight: 700; color: #1B365D; line-height: 1.2; } .subtitle { font-size: 1.125rem; color: #2A9D8F; font-weight: 400; margin-top: 0.25rem; } /* Navigation */ .nav-tabs { display: flex; gap: 0.5rem; margin-top: 1.5rem; flex-wrap: wrap; } .nav-tab { padding: 0.75rem 1.5rem; background: transparent; border: 2px solid #E5E7EB; border-radius: 10px; cursor: pointer; font-family: 'Poppins', sans-serif; font-size: 0.95rem; font-weight: 600; color: #6B7280; transition: all 0.3s ease; position: relative; overflow: hidden; } .nav-tab::before { content: ''; position: absolute; top: 0; left: 0; width: 0; height: 100%; background: linear-gradient(135deg, #1B365D 0%, #2A9D8F 100%); transition: width 0.3s ease; z-index: -1; } .nav-tab:hover { border-color: #2A9D8F; color: #1B365D; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(42, 157, 143, 0.2); } .nav-tab.active { background: linear-gradient(135deg, #1B365D 0%, #2A9D8F 100%); border-color: #1B365D; color: white; box-shadow: 0 4px 16px rgba(27, 54, 93, 0.3); } /* Main Content */ .main-content { flex: 1; padding: 3rem 2rem; max-width: 1400px; width: 100%; margin: 0 auto; } .content-section { display: none; animation: fadeIn 0.5s ease; } .content-section.active { display: block; } @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } } /* Cards */ .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; margin-bottom: 3rem; } .card { background: white; border-radius: 16px; padding: 2rem; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); transition: all 0.3s ease; border: 2px solid transparent; } .card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12); border-color: #2A9D8F; } .card-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 2px solid #F4F4F2; } .card-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; } .card-icon.rig { background: linear-gradient(135deg, #1B365D 0%, #2A4a6d 100%); } .card-icon.ria { background: linear-gradient(135deg, #2A9D8F 0%, #3FBDAE 100%); } .card h3 { font-family: 'Poppins', sans-serif; font-size: 1.5rem; font-weight: 600; color: #1B365D; margin: 0; } .card-label { display: inline-block; padding: 0.25rem 0.75rem; background: #E9A319; color: white; font-size: 0.75rem; font-weight: 600; border-radius: 6px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 1rem; } .card p { line-height: 1.7; color: #3D4852; margin-bottom: 1rem; } /* Taglines */ .tagline-list { display: flex; flex-direction: column; gap: 0.75rem; } .tagline-item { padding: 1rem 1.25rem; background: linear-gradient(135deg, #F4F4F2 0%, #FFFFFF 100%); border-left: 4px solid #2A9D8F; border-radius: 8px; font-family: 'Poppins', sans-serif; font-size: 1.125rem; font-weight: 500; color: #1B365D; transition: all 0.3s ease; } .tagline-item:hover { transform: translateX(8px); border-left-width: 6px; box-shadow: 0 4px 12px rgba(42, 157, 143, 0.15); } /* Color Palette */ .color-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem; } .color-swatch { text-align: center; } .color-box { height: 120px; border-radius: 12px; margin-bottom: 1rem; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease; cursor: pointer; } .color-box:hover { transform: scale(1.05); } .color-name { font-family: 'Poppins', sans-serif; font-weight: 600; color: #1B365D; margin-bottom: 0.25rem; } .color-hex { font-family: 'Source Sans Pro', monospace; color: #6B7280; font-size: 0.9rem; } /* Typography */ .font-demo { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 1.5rem; border: 2px solid #F4F4F2; } .font-demo h4 { font-family: 'Poppins', sans-serif; color: #2A9D8F; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem; } .font-sample { font-size: 2rem; margin-bottom: 0.5rem; } .font-sample.poppins { font-family: 'Poppins', sans-serif; font-weight: 600; color: #1B365D; } .font-sample.source { font-family: 'Source Sans Pro', sans-serif; font-weight: 400; color: #3D4852; } /* Slide Deck */ .slide-card { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 1.5rem; border-left: 5px solid #2A9D8F; box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06); transition: all 0.3s ease; } .slide-card:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); transform: translateX(4px); } .slide-number { display: inline-block; width: 36px; height: 36px; background: linear-gradient(135deg, #E9A319 0%, #F4B942 100%); color: white; border-radius: 50%; text-align: center; line-height: 36px; font-weight: 700; font-family: 'Poppins', sans-serif; margin-right: 1rem; box-shadow: 0 2px 8px rgba(233, 163, 25, 0.3); } .slide-header { display: flex; align-items: center; margin-bottom: 1rem; } .slide-title { font-family: 'Poppins', sans-serif; font-size: 1.5rem; font-weight: 600; color: #1B365D; margin: 0; } .slide-bullets { list-style: none; margin: 1rem 0 1rem 3rem; } .slide-bullets li { padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: #3D4852; line-height: 1.6; } .slide-bullets li::before { content: '→'; position: absolute; left: 0; color: #2A9D8F; font-weight: 700; } .visual-note { margin-top: 1rem; padding: 1rem; background: linear-gradient(135deg, #F4F4F2 0%, #FFFFFF 100%); border-radius: 8px; font-size: 0.95rem; color: #6B7280; font-style: italic; } .visual-note::before { content: '💡 Visual: '; font-style: normal; font-weight: 600; color: #E9A319; } /* Assets Section */ .asset-card { background: white; border-radius: 16px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); border: 2px solid #F4F4F2; } .asset-card h3 { font-family: 'Poppins', sans-serif; font-size: 1.75rem; font-weight: 600; color: #1B365D; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.75rem; } .asset-card h4 { font-family: 'Poppins', sans-serif; font-size: 1.25rem; font-weight: 600; color: #2A9D8F; margin-top: 1.5rem; margin-bottom: 0.75rem; } .asset-list { list-style: none; } .asset-list li { padding: 0.75rem 0; padding-left: 2rem; position: relative; color: #3D4852; line-height: 1.6; border-bottom: 1px solid #F4F4F2; } .asset-list li::before { content: '✓'; position: absolute; left: 0; color: #2A9D8F; font-weight: 700; font-size: 1.25rem; } .asset-list li:last-child { border-bottom: none; } /* Section Headers */ .section-header { margin-bottom: 2rem; padding-bottom: 1rem; border-bottom: 3px solid #2A9D8F; } .section-header h2 { font-family: 'Poppins', sans-serif; font-size: 2.25rem; font-weight: 700; color: white; margin-bottom: 0.5rem; } .section-header p { color: rgba(255, 255, 255, 0.85); font-size: 1.125rem; } /* Responsive */ @media (max-width: 768px) { h1 { font-size: 1.75rem; } .subtitle { font-size: 1rem; } .nav-tabs { gap: 0.5rem; } .nav-tab { padding: 0.6rem 1rem; font-size: 0.875rem; } .main-content { padding: 2rem 1rem; } .card-grid { grid-template-columns: 1fr; gap: 1.5rem; } .color-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } .section-header h2 { font-size: 1.75rem; } } /* Smooth scrolling */ html { scroll-behavior: smooth; } </style> </head> <body> <div class="app-container"> <header class="header"> <div class="header-content"> <div class="header-top"> <div class="logo-badge">RI</div> <div> <h1 id="main-title">Remote Integrity Brand Hub</h1> <p class="subtitle" id="main-subtitle">Complete brand strategy & presentation design for RIG + RIA</p> </div> </div> <nav class="nav-tabs"> <button class="nav-tab active" data-tab="brand" id="nav-brand-btn">Brand</button> <button class="nav-tab" data-tab="visual" id="nav-visual-btn">Visual Identity</button> <button class="nav-tab" data-tab="deck" id="nav-deck-btn">Pitch Deck</button> <button class="nav-tab" data-tab="assets" id="nav-assets-btn">Canva Assets</button> </nav> </div> </header> <main class="main-content"> <!-- Brand Section --> <section id="brand" class="content-section active"> <div class="section-header"> <h2>Brand Positioning & Messaging</h2> <p>Foundation stories and taglines for RIG and RIA</p> </div> <div class="card-grid"> <div class="card"> <div class="card-header"> <div class="card-icon rig">🏢</div> <h3>Remote Integrity Group</h3> </div> <span class="card-label">For-Profit</span> <p>Remote Integrity Group exists because trust shouldn't be a guessing game. As organizations embrace distributed workforces, a new category of risk has emerged��one that sits in the gap between traditional HR verification and cybersecurity.</p> <p>RIG provides the tools, technology, and expert services that help organizations verify their remote workforce operates with integrity—not through invasive surveillance, but through smart attestation, behavioral signals, and contractual clarity.</p> </div> <div class="card"> <div class="card-header"> <div class="card-icon ria">🤝</div> <h3>Remote Integrity Alliance</h3> </div> <span class="card-label">Nonprofit</span> <p>The Remote Integrity Alliance brings together employers, worker advocates, security professionals, and policymakers to establish shared standards for remote workforce integrity. We believe the future of work depends on trust—and trust requires common definitions.</p> <p>RIA develops open frameworks for attestation and verification, advocates for policies that balance security with worker rights, and provides education that helps organizations distinguish legitimate concerns from discriminatory practices.</p> </div> </div> <div class="card-grid"> <div class="card"> <h3 style="color: #1B365D; margin-bottom: 1.5rem;">RIG Taglines</h3> <div class="tagline-list"> <div class="tagline-item">Trust, verified.</div> <div class="tagline-item">Integrity at scale.</div> <div class="tagline-item">Know who's really on your team.</div> <div class="tagline-item">Remote work. Real accountability.</div> <div class="tagline-item">Verification without surveillance.</div> <div class="tagline-item">Workforce integrity, by design.</div> <div class="tagline-item">Beyond the background check.</div> <div class="tagline-item">The trust layer for distributed teams.</div> <div class="tagline-item">Secure your workforce. Respect your people.</div> <div class="tagline-item">Confidence in every connection.</div> </div> </div> <div class="card"> <h3 style="color: #2A9D8F; margin-bottom: 1.5rem;">RIA Taglines</h3> <div class="tagline-list"> <div class="tagline-item">Standards for a distributed world.</div> <div class="tagline-item">Building trust, together.</div> <div class="tagline-item">The integrity standard for remote work.</div> <div class="tagline-item">Fair. Secure. Transparent.</div> <div class="tagline-item">Common ground for workforce trust.</div> <div class="tagline-item">Where security meets fairness.</div> <div class="tagline-item">Defining integrity for the future of work.</div> <div class="tagline-item">One standard. Every stakeholder.</div> <div class="tagline-item">Trust is a team effort.</div> <div class="tagline-item">The open standard for remote integrity.</div> </div> </div> </div> </section> <!-- Visual Identity Section --> <section id="visual" class="content-section"> <div class="section-header"> <h2>Visual Identity</h2> <p>Colors, typography, and design direction</p> </div> <div class="card"> <h3 style="margin-bottom: 1.5rem;">Color Palette</h3> <div class="color-grid"> <div class="color-swatch"> <div class="color-box" style="background: #1B365D;"></div> <div class="color-name">Deep Navy</div> <div class="color-hex">#1B365D</div> <small style="color: #6B7280;">Primary</small> </div> <div class="color-swatch"> <div class="color-box" style="background: #2A9D8F;"></div> <div class="color-name">Teal</div> <div class="color-hex">#2A9D8F</div> <small style="color: #6B7280;">Secondary</small> </div> <div class="color-swatch"> <div class="color-box" style="background: #E9A319;"></div> <div class="color-name">Amber</div> <div class="color-hex">#E9A319</div> <small style="color: #6B7280;">Accent</small> </div> <div class="color-swatch"> <div class="color-box" style="background: #3D4852;"></div> <div class="color-name">Charcoal</div> <div class="color-hex">#3D4852</div> <small style="color: #6B7280;">Text Dark</small> </div> <div class="color-swatch"> <div class="color-box" style="background: #F4F4F2;"></div> <div class="color-name">Warm Gray</div> <div class="color-hex">#F4F4F2</div> <small style="color: #6B7280;">Background</small> </div> <div class="color-swatch"> <div class="color-box" style="background: #FFFFFF; border: 2px solid #E5E7EB;"></div> <div class="color-name">White</div> <div class="color-hex">#FFFFFF</div> <small style="color: #6B7280;">Clean</small> </div> </div> </div> <div class="font-demo"> <h4>Headlines & Subheads</h4> <div class="font-sample poppins">Poppins Semi-Bold</div> <p style="color: #6B7280; margin-bottom: 0;">Clean, geometric, modern. Use for headlines, buttons, and emphasis.</p> </div> <div class="font-demo"> <h4>Body Text</h4> <div class="font-sample source">Source Sans Pro Regular</div> <p style="color: #6B7280; margin-bottom: 0;">Highly readable, professional. Use for body copy, descriptions, and paragraphs.</p> </div> <div class="card"> <h3 style="margin-bottom: 1rem;">Design Principles</h3> <div class="slide-bullets" style="margin-left: 0;"> <li><strong>Assured, not aggressive:</strong> Like a well-designed fintech platform—confident without being intimidating</li> <li><strong>Modern compliance aesthetic:</strong> Think Stripe meets McKinsey Digital, not sci-fi war room</li> <li><strong>Human-centered:</strong> Abstract figures, inclusive imagery, focus on verification not surveillance</li> <li><strong>Clean & methodical:</strong> Lots of white space, clear hierarchy, structured layouts</li> <li><strong>Line icons preferred:</strong> 2-3px stroke weight, rounded corners, consistent style</li> <li><strong>Avoid clichés:</strong> No hooded figures, dramatic red warnings, or Matrix-style binary code</li> </div> </div> </section> <!-- Pitch Deck Section --> <section id="deck" class="content-section"> <div class="section-header"> <h2>Pitch Deck Structure</h2> <p>15-slide investor & government presentation</p> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">1</span> <h3 class="slide-title">Title Slide</h3> </div> <ul class="slide-bullets"> <li>Remote Integrity Group + Remote Integrity Alliance</li> <li>Workforce integrity for a distributed world</li> <li>Logo placement, presenter name, contact info</li> </ul> <div class="visual-note">Clean title slide with navy background, white text, subtle geometric pattern</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">2</span> <h3 class="slide-title">The Shift</h3> </div> <ul class="slide-bullets"> <li>35%+ of US knowledge workers now remote or hybrid</li> <li>Traditional verification assumes physical presence</li> <li>The perimeter disappeared—but our trust models didn't evolve</li> <li>New risks require new approaches</li> </ul> <div class="visual-note">Before/after diagram: "2019: Office perimeter" → "2024: Distributed endpoints"</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">3</span> <h3 class="slide-title">The Problem</h3> </div> <ul class="slide-bullets"> <li><strong>Ghost workers:</strong> Employees who aren't doing the work—or don't exist</li> <li><strong>Undisclosed overemployment:</strong> Full-time roles held simultaneously</li> <li><strong>Proxy arrangements:</strong> "US-based" roles performed overseas</li> <li><strong>Foreign-controlled entities:</strong> Shells obscuring workforce location</li> </ul> <div class="visual-note">Four-quadrant diagram with icon for each risk type, or iceberg showing visible vs. hidden risks</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">4</span> <h3 class="slide-title">Why This Matters Now</h3> </div> <ul class="slide-bullets"> <li>Regulatory scrutiny increasing (CISA, DOD, financial services)</li> <li>High-profile incidents eroding trust in remote arrangements</li> <li>Insurance and liability implications growing</li> <li>Talent competition pushing toward distributed models despite risks</li> </ul> <div class="visual-note">Timeline or "pressure gauge" showing multiple forces converging</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">5</span> <h3 class="slide-title">The Stakes</h3> </div> <ul class="slide-bullets"> <li><strong>Security:</strong> Unvetted access to systems, data, and IP</li> <li><strong>Compliance:</strong> Failed audits, regulatory penalties, contract violations</li> <li><strong>Operational:</strong> Productivity loss, project failures, quality issues</li> <li><strong>Reputational:</strong> Loss of customer and partner trust</li> </ul> <div class="visual-note">Sector icons (shield, building, healthcare cross) with consequence callouts</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">6</span> <h3 class="slide-title">Our Approach</h3> </div> <ul class="slide-bullets"> <li><strong>Attestation:</strong> Structured declarations that create accountability</li> <li><strong>Behavioral signals:</strong> Patterns indicating risks (not keystroke surveillance)</li> <li><strong>Contractual clarity:</strong> Templates and standards defining expectations</li> <li><strong>Incident review:</strong> Expert analysis when concerns arise</li> </ul> <div class="visual-note">"Four pillars" or circular process diagram showing the interconnected approach</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">7</span> <h3 class="slide-title">How It Works (RIG)</h3> </div> <ul class="slide-bullets"> <li><strong>Intake:</strong> Worker completes verified attestation during onboarding</li> <li><strong>Monitoring:</strong> Lightweight behavioral analytics flag anomalies</li> <li><strong>Scoring:</strong> Risk scores help prioritize review without false alarms</li> <li><strong>Response:</strong> Expert review and incident support when needed</li> </ul> <div class="visual-note">Linear flow diagram or "funnel" showing the process stages</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">8</span> <h3 class="slide-title">The Alliance (RIA)</h3> </div> <ul class="slide-bullets"> <li>Open attestation frameworks adopted across industries</li> <li>Ethical guidelines for verification (what's appropriate, what isn't)</li> <li>Training and certification for HR, security, and compliance teams</li> <li>Policy advocacy ensuring regulations distinguish integrity from discrimination</li> </ul> <div class="visual-note">Network diagram showing stakeholders (employers, workers, policymakers) connected through RIA</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">9</span> <h3 class="slide-title">Ethics & Privacy</h3> </div> <ul class="slide-bullets"> <li>We verify behavior, contracts, and security posture—not nationality or ethnicity</li> <li>Designed to meet GDPR, CCPA, and emerging AI governance standards</li> <li>Transparency: Workers know what's being assessed and why</li> <li>Proportionality: Verification intensity matches actual risk level</li> </ul> <div class="visual-note">Scale/balance icon, or side-by-side showing "What we assess" vs. "What we don't"</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">10</span> <h3 class="slide-title">Market Opportunity</h3> </div> <ul class="slide-bullets"> <li>$50B+ spent annually on background checks—only 2% addresses remote risks</li> <li>60% of enterprises report concerns about contractor verification adequacy</li> <li>Federal contractors face new compliance requirements with no clear solution</li> <li>First-mover advantage in defining the category</li> </ul> <div class="visual-note">Market size graphic or TAM/SAM/SOM diagram</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">11</span> <h3 class="slide-title">Target Customers</h3> </div> <ul class="slide-bullets"> <li><strong>Defense-adjacent:</strong> Federal contractors, cleared facilities, critical infrastructure</li> <li><strong>Regulated industries:</strong> Financial services, healthcare, legal services</li> <li><strong>Enterprise:</strong> Large distributed teams, global operations, high contractor ratios</li> <li><strong>Staffing & MSPs:</strong> Firms placing remote talent who need to vouch for integrity</li> </ul> <div class="visual-note">Customer segment icons arranged by priority tier</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">12</span> <h3 class="slide-title">Technology Approach</h3> </div> <ul class="slide-bullets"> <li>API-first platform integrating with existing HR and security systems</li> <li>Privacy-preserving analytics (no raw keystroke or screen capture)</li> <li>Configurable risk models by role sensitivity and sector requirements</li> <li>Audit trails that satisfy compliance reviewers</li> </ul> <div class="visual-note">Simple architecture diagram showing integration points, or "tech stack" icons</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">13</span> <h3 class="slide-title">Roadmap</h3> </div> <ul class="slide-bullets"> <li><strong>Now:</strong> Core platform, initial enterprise pilots, RIA founding charter</li> <li><strong>6 months:</strong> Attestation framework v1.0, first government pilot</li> <li><strong>12 months:</strong> API marketplace, certification program launch</li> <li><strong>24 months:</strong> Industry standard adoption, international expansion framework</li> </ul> <div class="visual-note">Horizontal roadmap with milestone markers</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">14</span> <h3 class="slide-title">Government Relevance</h3> </div> <ul class="slide-bullets"> <li>Supports CISA workforce security initiatives</li> <li>Complements (doesn't replace) existing clearance processes</li> <li>Addresses gaps identified in critical infrastructure workforce reviews</li> <li>Potential FedRAMP pathway for government deployment</li> </ul> <div class="visual-note">US government building icon or CISA/DOD/DHS logo placeholders (conceptual)</div> </div> <div class="slide-card"> <div class="slide-header"> <span class="slide-number">15</span> <h3 class="slide-title">The Ask / Next Steps</h3> </div> <ul class="slide-bullets"> <li><strong>For investors:</strong> Seed round to accelerate platform development and GTM</li> <li><strong>For partners:</strong> Pilot programs, integration partnerships, standards collaboration</li> <li><strong>For government:</strong> Advisory relationships, pilot opportunities, policy input</li> </ul> <div class="visual-note">Clean CTA slide with contact details and logo, possibly QR code</div> </div> </section> <!-- Canva Assets Section --> <section id="assets" class="content-section"> <div class="section-header"> <h2>Canva Asset Recommendations</h2> <p>Templates, graphics, and reusable components</p> </div> <div class="asset-card"> <h3>📋 Recommended Template Styles</h3> <p style="margin-bottom: 1.5rem; color: #6B7280;">Search for these in Canva's presentation templates:</p> <h4>1. Minimalist Business Pitch Deck</h4> <ul class="asset-list"> <li>Keywords: "professional," "corporate," "startup pitch," "investor deck"</li> <li>Look for navy/teal color schemes with clean geometric layouts</li> <li>Should include slide masters for data viz, timelines, team pages</li> <li>Lots of white space and structured grids</li> </ul> <h4>2. Modern Tech Company Presentation</h4> <ul class="asset-list"> <li>Designed for SaaS or fintech aesthetic</li> <li>Features gradient backgrounds and isometric illustrations</li> <li>Icon-heavy slides with built-in diagram layouts</li> <li>Good for process flows and system architecture</li> </ul> <h4>3. Annual Report / Corporate Overview</h4> <ul class="asset-list"> <li>More formal, suitable for government/enterprise audiences</li> <li>Structured grids and chart placeholders</li> <li>Professional photography integration points</li> <li>Look for 15+ slide templates for more layout variety</li> </ul> </div> <div class="asset-card"> <h3>🎨 Template Adaptation Guide</h3> <h4>Step 1: Update Colors</h4> <ul class="asset-list"> <li>Go to Brand Kit (Canva Pro) or manually update each element</li> <li>Replace template primary → #1B365D (Navy)</li> <li>Replace template accent → #2A9D8F (Teal) or #E9A319 (Amber)</li> <li>Replace backgrounds → #F4F4F2 (Warm Gray) or #FFFFFF</li> </ul> <h4>Step 2: Update Typography</h4> <ul class="asset-list"> <li>Select all text → Change to Poppins (headlines) and Source Sans Pro (body)</li> <li>Maintain hierarchy: titles 32-44pt, subheads 24-28pt, body 16-20pt</li> <li>Ensure all headings use Poppins Semi-Bold or Bold</li> </ul> <h4>Step 3: Refresh Icons</h4> <ul class="asset-list"> <li>Replace template icons with line-style alternatives</li> <li>Search "line icon [concept]" in Canva Elements</li> <li>Ensure consistent stroke weight (2-3px) across all icons</li> <li>Use navy or teal for icon colors</li> </ul> <h4>Step 4: Update Imagery</h4> <ul class="asset-list"> <li>Replace stock photos with abstract graphics or illustrations</li> <li>If using photos: diverse, professional remote work imagery</li> <li>Avoid clichés: no hooded figures or "padlock on keyboard" images</li> </ul> </div> <div class="asset-card"> <h3>�� Reusable Graphics to Create</h3> <h4>1. Remote Integrity Lifecycle Diagram</h4> <p style="margin-left: 2rem; margin-bottom: 1rem; color: #6B7280;"><em>Core visual for pitch decks, website, marketing materials</em></p> <ul class="asset-list"> <li><strong>Format:</strong> Circular or linear process flow with 5 stages</li> <li><strong>Stage 1 - Attest:</strong> Clipboard icon, worker provides declarations</li> <li><strong>Stage 2 - Integrate:</strong> Puzzle icon, platform connects to systems</li> <li><strong>Stage 3 - Monitor:</strong> Dashboard icon, behavioral signals analyzed</li> <li><strong>Stage 4 - Score:</strong> Gauge icon, risk assessment generated</li> <li><strong>Stage 5 - Review:</strong> Magnifying glass icon, expert analysis</li> <li><strong>Design notes:</strong> Teal cycle arrows, navy labels, amber highlights</li> </ul> <h4>2. Attestation Flow Infographic</h4> <p style="margin-left: 2rem; margin-bottom: 1rem; color: #6B7280;"><em>Shows onboarding process for customer education</em></p> <ul class="asset-list"> <li><strong>Format:</strong> Horizontal flowchart or numbered steps</li> <li><strong>Step 1:</strong> Invitation sent (email icon)</li> <li><strong>Step 2:</strong> Identity verification (ID card icon)</li> <li><strong>Step 3:</strong> Attestation questions (checklist icon)</li> <li><strong>Step 4:</strong> Digital signature (pen icon)</li> <li><strong>Step 5:</strong> Record stored (shield icon)</li> <li><strong>Outcome:</strong> Integrity baseline established (checkmark)</li> </ul> <h4>3. Risk Score Gauge Widget</h4> <p style="margin-left: 2rem; margin-bottom: 1rem; color: #6B7280;"><em>Visual for platform demos and explainer content</em></p> <ul class="asset-list"> <li><strong>Format:</strong> Semicircular gauge or horizontal bar with zones</li> <li><strong>Green (0-30):</strong> "Baseline" – Standard verification</li> <li><strong>Yellow (31-60):</strong> "Elevated" – Additional review recommended</li> <li><strong>Orange (61-80):</strong> "Heightened" – Priority investigation</li> <li><strong>Red (81-100):</strong> "Critical" – Immediate action required</li> <li><strong>Design notes:</strong> Gradient fills, indicator needle, explanation label</li> </ul> <h4>4. Stakeholder Benefits Matrix</h4> <p style="margin-left: 2rem; margin-bottom: 1rem; color: #6B7280;"><em>Quick reference for what different audiences gain</em></p> <ul class="asset-list"> <li><strong>Format:</strong> Grid or table graphic</li> <li><strong>Columns:</strong> Employer | Worker | Regulator | Industry</li> <li><strong>Rows:</strong> What they gain | What we provide | Key concern addressed</li> <li><strong>Design notes:</strong> Icons for each stakeholder, color-coded by type</li> </ul> </div> <div class="asset-card"> <h3>📦 Additional Assets</h3> <ul class="asset-list"> <li><strong>One-pager templates:</strong> Single-page PDFs for each audience (investor, government, enterprise)</li> <li><strong>Social media series:</strong> Quote cards, stat highlights, announcements sized for LinkedIn</li> <li><strong>Icon library:</strong> Custom set of 20-30 line icons for consistent use</li> <li><strong>Email signature banner:</strong> Branded graphic for team member footers</li> <li><strong>Webinar slide template:</strong> Modified pitch deck optimized for virtual presentations</li> </ul> </div> <div class="card" style="margin-top: 2rem; background: linear-gradient(135deg, #1B365D 0%, #2A9D8F 100%); color: white;"> <h3 style="color: white; margin-bottom: 1rem;">🎯 Quick Reference</h3> <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;"> <div> <h4 style="color: #E9A319; margin-bottom: 0.5rem;">RIG (For-Profit)</h4> <p style="margin-bottom: 0.5rem;"><strong>Primary Color:</strong> Navy #1B365D</p> <p style="margin-bottom: 0.5rem;"><strong>Tone:</strong> Expert, authoritative</p> <p style="margin-bottom: 0.5rem;"><strong>Tagline:</strong> "Trust, verified."</p> <p><strong>Audience:</strong> Buyers, enterprise, government</p> </div> <div> <h4 style="color: #E9A319; margin-bottom: 0.5rem;">RIA (Nonprofit)</h4> <p style="margin-bottom: 0.5rem;"><strong>Primary Color:</strong> Teal #2A9D8F</p> <p style="margin-bottom: 0.5rem;"><strong>Tone:</strong> Collaborative, open</p> <p style="margin-bottom: 0.5rem;"><strong>Tagline:</strong> "Standards for a distributed world."</p> <p><strong>Audience:</strong> All stakeholders, community</p> </div> </div> </div> </section> </main> </div> <script> const defaultConfig = { main_title: "Remote Integrity Brand Hub", main_subtitle: "Complete brand strategy & presentation design for RIG + RIA", nav_brand: "Brand", nav_visual: "Visual Identity", nav_deck: "Pitch Deck", nav_assets: "Canva Assets", background_color: "#0a1628", surface_color: "#FFFFFF", text_color: "#3D4852", primary_action_color: "#2A9D8F", secondary_action_color: "#1B365D", font_family: "Poppins", font_size: 16 }; async function onConfigChange(config) { const mainTitle = config.main_title || defaultConfig.main_title; const mainSubtitle = config.main_subtitle || defaultConfig.main_subtitle; const navBrand = config.nav_brand || defaultConfig.nav_brand; const navVisual = config.nav_visual || defaultConfig.nav_visual; const navDeck = config.nav_deck || defaultConfig.nav_deck; const navAssets = config.nav_assets || defaultConfig.nav_assets; const backgroundColor = config.background_color || defaultConfig.background_color; const surfaceColor = config.surface_color || defaultConfig.surface_color; const textColor = config.text_color || defaultConfig.text_color; const primaryActionColor = config.primary_action_color || defaultConfig.primary_action_color; const secondaryActionColor = config.secondary_action_color || defaultConfig.secondary_action_color; const fontFamily = config.font_family || defaultConfig.font_family; const fontSize = config.font_size || defaultConfig.font_size; // Update text content document.getElementById('main-title').textContent = mainTitle; document.getElementById('main-subtitle').textContent = mainSubtitle; document.getElementById('nav-brand-btn').textContent = navBrand; document.getElementById('nav-visual-btn').textContent = navVisual; document.getElementById('nav-deck-btn').textContent = navDeck; document.getElementById('nav-assets-btn').textContent = navAssets; // Update colors document.body.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, ${secondaryActionColor} 50%, #2A4a6d 100%)`; const cards = document.querySelectorAll('.card, .slide-card, .asset-card, .font-demo'); cards.forEach(card => { card.style.backgroundColor = surfaceColor; }); document.querySelectorAll('.card p, .slide-bullets li, .asset-list li').forEach(el => { el.style.color = textColor; }); const navTabs = document.querySelectorAll('.nav-tab'); navTabs.forEach(tab => { if (!tab.classList.contains('active')) { tab.style.color = textColor; } }); const activeTab = document.querySelector('.nav-tab.active'); if (activeTab) { activeTab.style.background = `linear-gradient(135deg, ${secondaryActionColor} 0%, ${primaryActionColor} 100%)`; } // Update fonts const baseFontStack = 'Source Sans Pro, -apple-system, BlinkMacSystemFont, sans-serif'; const headingFontStack = `${fontFamily}, ${baseFontStack}`; document.querySelectorAll('h1, h2, h3, h4, .nav-tab, .tagline-item, .slide-title, .color-name').forEach(el => { el.style.fontFamily = headingFontStack; }); document.querySelectorAll('p, li, .subtitle').forEach(el => { el.style.fontFamily = baseFontStack; }); // Update font sizes document.querySelector('h1').style.fontSize = `${fontSize * 2.5}px`; document.querySelector('.subtitle').style.fontSize = `${fontSize * 1.125}px`; document.querySelectorAll('h2').forEach(el => el.style.fontSize = `${fontSize * 2.25}px`); document.querySelectorAll('h3').forEach(el => el.style.fontSize = `${fontSize * 1.5}px`); document.querySelectorAll('p, li').forEach(el => el.style.fontSize = `${fontSize}px`); } // Tab navigation document.querySelectorAll('.nav-tab').forEach(tab => { tab.addEventListener('click', () => { const targetTab = tab.dataset.tab; // Update active states document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active')); document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active')); tab.classList.add('active'); document.getElementById(targetTab).classList.add('active'); // Re-apply config to update active tab styling if (window.elementSdk && window.elementSdk.config) { onConfigChange(window.elementSdk.config); } }); }); // Initialize Element SDK if (window.elementSdk) { window.elementSdk.init({ defaultConfig, onConfigChange, mapToCapabilities: (config) => ({ recolorables: [ { get: () => config.background_color || defaultConfig.background_color, set: (value) => { config.background_color = value; window.elementSdk.setConfig({ background_color: value }); } }, { get: () => config.surface_color || defaultConfig.surface_color, set: (value) => { config.surface_color = value; window.elementSdk.setConfig({ surface_color: value }); } }, { get: () => config.text_color || defaultConfig.text_color, set: (value) => { config.text_color = value; window.elementSdk.setConfig({ text_color: value }); } }, { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (value) => { config.primary_action_color = value; window.elementSdk.setConfig({ primary_action_color: value }); } }, { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (value) => { config.secondary_action_color = value; window.elementSdk.setConfig({ secondary_action_color: value }); } } ], borderables: [], fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (value) => { config.font_family = value; window.elementSdk.setConfig({ font_family: value }); } }, fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (value) => { config.font_size = value; window.elementSdk.setConfig({ font_size: value }); } } }), mapToEditPanelValues: (config) => new Map([ ["main_title", config.main_title || defaultConfig.main_title], ["main_subtitle", config.main_subtitle || defaultConfig.main_subtitle], ["nav_brand", config.nav_brand || defaultConfig.nav_brand], ["nav_visual", config.nav_visual || defaultConfig.nav_visual], ["nav_deck", config.nav_deck || defaultConfig.nav_deck], ["nav_assets", config.nav_assets || defaultConfig.nav_assets] ]) }); } </script> </body> </html>
+
